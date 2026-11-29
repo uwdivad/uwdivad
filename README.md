@@ -34,16 +34,16 @@ Every token my AI coding agents burn is metered — Claude Code, Codex CLI, and 
 
 </details>
 
-**Last 30 days** — tokens/day, peak 4.4M on Oct 30
+**Last 30 days** — tokens/day, peak 2.1M on Nov 14
 
 ```text
-█                                                          
-█                                                          
-█                                                          
-█                             █                            
-█                             █             █              
-█     █ █ █                   █     █     █ █ █            
+                            █                              
+                            █                              
+                            █             █                
+                            █             █                
+        █                   █             █                
+    █ █ █                   █     █     █ █ █              
 ```
 
-<sub>Updated 2026-11-28 · input/output exclude cache reads</sub>
+<sub>Updated 2026-11-29 · input/output exclude cache reads</sub>
 <!-- usage:end -->
