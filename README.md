@@ -8,11 +8,11 @@ My recent work includes production LLM pipelines, MCP-based tools, and Kubernete
 
 Every token my AI coding agents burn is metered — Claude Code, Codex CLI, and Antigravity session logs sync to Postgres via a small usage-collector script, and a nightly Action rebuilds this section from the database.
 
-**13.8B tokens processed** · **73,738 requests** · **18 models** · since March 2026
+**14.0B tokens processed** · **74,463 requests** · **18 models** · since March 2026
 
 | Agent | Requests | Input | Output | Cache reads |
 |---|--:|--:|--:|--:|
-| 🟠 Claude Code (Anthropic) | 70,448 | 3.7M | 100.2M | 12.9B |
+| 🟠 Claude Code (Anthropic) | 71,173 | 3.7M | 101.5M | 13.1B |
 | ⚪ Codex CLI (OpenAI) | 3,118 | 10.5M | 1.2M | 320.2M |
 | 🔵 Antigravity (Google) | 172 | 1.1M | 183K | 15.4M |
 
@@ -23,9 +23,9 @@ Every token my AI coding agents burn is metered — Claude Code, Codex CLI, and 
 |---|--:|--:|
 | claude-fable-5-1 | 41.7M | 13,464 |
 | claude-fable-5 | 21.2M | 15,124 |
-| claude-opus-5-5 | 18.0M | 17,805 |
+| claude-opus-5-5 | 18.1M | 17,909 |
+| claude-fable-5-2 | 6.8M | 3,272 |
 | claude-opus-5 | 6.1M | 12,708 |
-| claude-fable-5-2 | 5.6M | 2,651 |
 | claude-opus-4-8 | 5.1M | 4,821 |
 | claude-sonnet-4-6 | 1.3M | 1,866 |
 | gpt-5.6-sol | 762K | 2,058 |
@@ -37,13 +37,13 @@ Every token my AI coding agents burn is metered — Claude Code, Codex CLI, and 
 **Last 30 days** — tokens/day, peak 4.8M on Dec 2
 
 ```text
-                                              █       █    
-                                              █       █    
-                                              █       █    
-          █                                   █       █    
-          █             █                     █ █     █    
-          █     █     █ █ █                 █ █ █ █ █ █ █  
+                                            █       █      
+                                            █       █      
+                                            █       █      
+        █                                   █       █      
+        █             █                     █ █     █     █
+        █     █     █ █ █                 █ █ █ █ █ █ █ █ █
 ```
 
-<sub>Updated 2026-12-08 · input/output exclude cache reads</sub>
+<sub>Updated 2026-12-09 · input/output exclude cache reads</sub>
 <!-- usage:end -->
